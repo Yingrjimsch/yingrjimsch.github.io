@@ -1,14 +1,21 @@
 .social-links > a > svg {
+    display: block;
     fill: var(--primaryFont);
-    width: 24px;
-    cursor: pointer;
+    width: 34px;
+    height: 34px;
+    /* Expand the octagon around the symbol while keeping the artwork at the same scale. */
+    clip-path: polygon(
+        11px 1px, 23px 1px, 33px 11px, 33px 23px,
+        23px 33px, 11px 33px, 1px 23px, 1px 11px
+    );
 }
 
-.social-links > a > svg:hover {
+.social-links > a:is(:hover, :focus-visible) > svg {
     fill: var(--neonViolet);
-    border-radius: 15px;
-    box-shadow: 0 0 5px var(--neonViolet), 0 0 25px var(--neonViolet), 0 0 50px var(--neonViolet),
-      0 0 100px var(--neonViolet);
+}
+
+.social-links > a:is(:hover, :focus-visible) {
+    filter: drop-shadow(0 0 5px var(--neonViolet)) drop-shadow(0 0 15px var(--neonViolet));
 }
 
 .social-links {

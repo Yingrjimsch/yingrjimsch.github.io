@@ -1,2 +1,47 @@
 @import '../sharedStyles.css';
 @import '../subSiteNavStyle.css';
+
+body {
+    overflow-y: auto;
+}
+
+main {
+    width: min(80%, 40rem);
+    margin: 5vh auto;
+    color: var(--primaryFont);
+    font-family: system-ui, sans-serif;
+}
+
+.question-row {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.question-row input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.65rem 0.85rem;
+    border: 3px solid var(--primaryFont);
+    border-image: url('../projects/card-border.svg') 12 / 12px stretch;
+    clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px),
+        calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px);
+    background: var(--bg);
+    color: var(--white);
+    font: inherit;
+}
+
+.question-row input:focus-visible {
+    background: #322338;
+}
+
+.question-row button {
+    padding-inline: 1rem;
+    font: inherit;
+}
+
+#answer {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.5;
+}

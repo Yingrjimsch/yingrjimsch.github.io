@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script type="module" src="./chat.js"></script>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -16,8 +17,21 @@
         <ul>
             <li><a href="/" data-text="home">home</a></li>
             <li><a href="../projects/" data-text="projects">projects</a></li>
-            <li><a target="_blank" href="../assets/CV_Gabriel_Nobel.pdf" data-text="resume">resume</a></li>
         </ul>
     </nav>
+    <main>
+        <article id="biography" aria-label="Gabriel Nobel">
+            <p>Here comes the Bio</p>
+        </article>
+        <form id="qwen-form">
+            <label for="question">Ask Qwen</label>
+            <div class="question-row">
+                <input id="question" type="text" placeholder="Type a question…" required>
+                <button type="submit" disabled>Send</button>
+            </div>
+        </form>
+        <p id="chat-status" role="status">Loading Qwen…</p>
+        <p id="answer" aria-label="Qwen’s answer"></p>
+    </main>
 </body>
 </html>
